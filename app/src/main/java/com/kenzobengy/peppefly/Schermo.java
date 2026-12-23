@@ -28,12 +28,15 @@ public class Schermo extends FrameLayout implements TextureView.SurfaceTextureLi
     @Override public void onSurfaceTextureAvailable(SurfaceTexture t, int w, int h) {
         if (!acceso || v == null || v.getSurfaceTexture() != t) return;
         Diario.scrivi("schermo video pronto, decodifica " + inUso());
-        if (usaSicuro) { DecoderSicuro d = sicuro = new DecoderSicuro(new Surface(t), (a, b) -> post(() -> { vw = a; vh = b; requestLayout(); })); Drone.I.video = d::dati; }
+        if (usaSicuro) { DecoderSicuro d = sicuro = new DecoderSicuro(new Surface(t), this::iniziale, (a, b) -> post(() -> { vw = a; vh = b; requestLayout(); })); Drone.I.video = d::dati; }
         else try { DJICodecManager m = chip = new DJICodecManager(getContext().getApplicationContext(), t, w, h); Drone.I.video = m::sendDataToDecoder; } catch (Throwable e) { Diario.scrivi("decodifica chip: " + e); if (modo() == AUTO) post(this::passaASicura); }
     }
     @Override public void onSurfaceTextureSizeChanged(SurfaceTexture t, int w, int h) { if (chip != null) try { chip.onSurfaceSizeChanged(w, h, 0); } catch (Throwable ignored) { } }
     @Override public boolean onSurfaceTextureDestroyed(SurfaceTexture t) { if (v != null && v.getSurfaceTexture() == t) ferma(); return true; }
     @Override public void onSurfaceTextureUpdated(SurfaceTexture t) { quadri++; ultimoQuadro = System.currentTimeMillis(); if (chip != null) try { int a = chip.getVideoWidth(), b = chip.getVideoHeight(); if (a > 0 && b > 0 && (a != vw || b != vh)) { vw = a; vh = b; Diario.scrivi("video " + a + "×" + b); requestLayout(); } } catch (Throwable ignored) { } }
+    /** wm160 è la sigla interna DJI del Mavic Mini. */
+    private byte[] iniziale(int w, int h) { int r = getResources().getIdentifier("iframe_" + w + "x" + h + "_wm160", "raw", getContext().getPackageName()); if (r == 0) return null; try (java.io.InputStream i = getResources().openRawResource(r)) { return leggi(i); } catch (Exception e) { return null; } }
+    private static byte[] leggi(java.io.InputStream i) throws java.io.IOException { java.io.ByteArrayOutputStream o = new java.io.ByteArrayOutputStream(); byte[] b = new byte[8192]; int n; while ((n = i.read(b)) > 0) o.write(b, 0, n); return o.toByteArray(); }
     private void passaASicura() { if (!acceso || usaSicuro) return; Diario.scrivi("il chip non mostra immagini: passo alla decodifica sicura"); sp.edit().putBoolean("chipFermo", true).apply(); avviso = "Il chip si è bloccato: uso la decodifica sicura"; ferma(); usaSicuro = true; nuovaVista(); }
     /** Vero se arrivano dati video ma l'immagine è ferma. Da chiamare circa due volte al secondo. */
     boolean controlla() {

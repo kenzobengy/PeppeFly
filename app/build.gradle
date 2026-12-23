@@ -1,6 +1,7 @@
 plugins { id 'com.android.application' }
 // La chiave DJI arriva dai Secrets di GitHub: non va mai scritta qui
-def chiaveDji = (System.getenv('DJI_APP_KEY') ?: '').trim()
+// (si prende solo il codice, anche se accanto è rimasta qualche altra parola)
+def chiaveDji = ((System.getenv('DJI_APP_KEY') ?: '') =~ /[0-9a-f]{24}/).with { it.find() ? it.group() : '' }
 android {
     namespace 'com.kenzobengy.peppefly'
     compileSdk 35

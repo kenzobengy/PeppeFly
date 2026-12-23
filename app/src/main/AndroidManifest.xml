@@ -8,11 +8,11 @@
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
     <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
     <uses-permission android:name="android.permission.VIBRATE"/>
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" tools:replace="android:maxSdkVersion"/>
-    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" tools:replace="android:maxSdkVersion"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"/>
     <uses-feature android:name="android.hardware.usb.host" android:required="false"/>
     <uses-feature android:name="android.hardware.usb.accessory" android:required="false"/>
-    <application android:name=".App" android:label="PeppeFly" android:icon="@mipmap/ic_launcher" android:theme="@style/Tema" android:allowBackup="false" android:largeHeap="true" android:extractNativeLibs="true" android:requestLegacyExternalStorage="true" tools:replace="android:label,android:icon,android:theme,android:allowBackup">
+    <application android:name=".App" android:label="PeppeFly" android:icon="@mipmap/ic_launcher" android:theme="@style/Tema" android:allowBackup="false" android:largeHeap="true" android:requestLegacyExternalStorage="true">
         <uses-library android:name="org.apache.http.legacy" android:required="false"/>
         <uses-library android:name="com.android.future.usb.accessory" android:required="false"/>
         <meta-data android:name="com.dji.sdk.API_KEY" android:value="${chiaveDji}"/>

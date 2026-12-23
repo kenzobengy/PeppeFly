@@ -29,7 +29,7 @@ public class Drone {
     private BaseComponent fcVisto, batVista, linkVisto;
 
     void registra(Context c) {
-        if (stato == Stato.REGISTRO || stato == Stato.REGISTRATO) return;
+        if (finto || stato == Stato.REGISTRO || stato == Stato.REGISTRATO) return;
         stato = Stato.REGISTRO; messaggio = "";
         new Thread(() -> {
             try {
@@ -52,9 +52,11 @@ public class Drone {
     private static String nome(BaseProduct p) { try { return p == null ? "nessuno" : p.getModel() == null ? p.getClass().getSimpleName() : p.getModel().getDisplayName(); } catch (Throwable e) { return "?"; } }
     private void azzera() { collegato = radiocomando = casa = posizione = inVolo = false; batteria = satelliti = gps = segnale = -1; modello = modo = ""; ultimoDato = ultimaBatteria = 0; fcVisto = batVista = linkVisto = null; }
 
+    /** Solo per le prove automatiche: dati finti al posto del drone. */
+    boolean finto;
     /** Da chiamare circa due volte al secondo: aggancia i componenti man mano che compaiono. */
     void controlla() {
-        if (stato != Stato.REGISTRATO) return;
+        if (finto || stato != Stato.REGISTRATO) return;
         try {
             BaseProduct p = DJISDKManager.getInstance().getProduct();
             if (!(p instanceof Aircraft)) { if (collegato || radiocomando) azzera(); return; }
