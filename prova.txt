@@ -1,0 +1,55 @@
+s_glBindAttribLocation: bind attrib 0 name position
+s_glBindAttribLocation: bind attrib 1 name color
+s_glBindAttribLocation: bind attrib 2 name localCoord
+kit: java.lang.UnsupportedOperationException: il kit DJI funziona solo su processori ARM
+	at com.kenzobengy.peppefly.App.attachBaseContext(App.java:19)
+	at android.app.Application.attach(Application.java:346)
+	at android.app.Instrumentation.newApplication(Instrumentation.java:1283)
+	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1458)
+	at android.app.LoadedApk.makeApplicationInner(LoadedApk.java:1395)
+	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:6959)
+	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(Unknown Source:0)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2236)
+	at android.os.Handler.dispatchMessage(Handler.java:106)
+	at android.os.Looper.loopOnce(Looper.java:205)
+	at android.os.Looper.loop(Looper.java:294)
+	at android.app.ActivityThread.main(ActivityThread.java:8177)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+
+OK avvio
+OK schermate
+   quadri mostrati 90
+OK video intero
+   quadri mostrati 98
+OK video rinfresco
+   quadri mostrati 106
+OK video rinfresco43
+   179.3905508335928
+OK distanza
+OK opzioni
+21:30:38.932 PeppeFly V01 · Android 14 · Google sdk_gphone64_x86_64
+21:30:46.486 decodifica scelta: 2
+21:30:46.490 schermo video pronto, decodifica sicura
+21:30:48.402 flusso 1280×720
+21:30:48.471 aperto c2.android.avc.decoder
+21:30:48.472 decoder sicuro parte da fotogramma intero
+21:30:48.733 video 1280×720
+21:30:53.810 decodifica scelta: 2
+21:30:53.823 schermo video pronto, decodifica sicura
+21:30:55.366 flusso 1280×720
+21:30:55.393 aperto c2.android.avc.decoder
+21:30:55.395 decoder sicuro parte da fotogramma DJI
+21:30:55.578 video 1280×720
+21:31:01.222 decoder sicuro occupato
+21:31:01.231 decodifica scelta: 2
+21:31:01.233 decoder sicuro: android.media.MediaCodec$CodecException: 
+21:31:01.245 schermo video pronto, decodifica sicura
+21:31:02.785 flusso 960×720
+21:31:02.835 aperto c2.android.avc.decoder
+21:31:02.852 decoder sicuro parte da fotogramma DJI
+21:31:03.044 video 960×720
+
+TUTTO OK
+

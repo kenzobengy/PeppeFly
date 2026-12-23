@@ -1,0 +1,1 @@
+12-23 21:31:11.553 I/PEPPEFLY( 5418): PeppeFly V01 · Android 14 · Google sdk_gphone64_x86_64

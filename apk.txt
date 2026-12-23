@@ -1,0 +1,312 @@
+-rw-r--r-- 1 runner runner 60986525 Dec 23 21:29 app/build/outputs/apk/debug/PeppeFly_V01.apk
+  1715568  1981-01-01 01:01   lib/arm64-v8a/libDJICSDKCommon.so
+  8015232  1981-01-01 01:01   lib/arm64-v8a/libDJIFlySafeCore.so
+   130400  1981-01-01 01:01   lib/arm64-v8a/libDJIMOP.so
+   342176  1981-01-01 01:01   lib/arm64-v8a/libDJIMOPJni.so
+  1031536  1981-01-01 01:01   lib/arm64-v8a/libDJISDKLOGJNI.so
+  2239888  1981-01-01 01:01   lib/arm64-v8a/libDJIUpgradeCore.so
+   388512  1981-01-01 01:01   lib/arm64-v8a/libDJIUpgradeJNI.so
+  5086592  1981-01-01 01:01   lib/arm64-v8a/libDJIWaypointV2Core.so
+     9608  1981-01-01 01:01   lib/arm64-v8a/libDjiAffinity.so
+    38880  1981-01-01 01:01   lib/arm64-v8a/libDjiLiveviewAR.so
+  2895232  1981-01-01 01:01   lib/arm64-v8a/libFR.so
+    32128  1981-01-01 01:01   lib/arm64-v8a/libFRCorkscrew.so
+   347520  1981-01-01 01:01   lib/arm64-v8a/libFlyForbid.so
+    28032  1981-01-01 01:01   lib/arm64-v8a/libGroudStation.so
+   321624  1981-01-01 01:01   lib/arm64-v8a/libLiveviewARCore.so
+   843152  1981-01-01 01:01   lib/arm64-v8a/libSDKRelativeJNI.so
+   876077  1981-01-01 01:01   lib/arm64-v8a/libSdkyclx_clx.so
+    48512  1981-01-01 01:01   lib/arm64-v8a/libUpgradeVerify.so
+   215184  1981-01-01 01:01   lib/arm64-v8a/libartcm_jni.so
+ 13407624  1981-01-01 01:01   lib/arm64-v8a/libdataclx.so
+   286096  1981-01-01 01:01   lib/arm64-v8a/libdjifs_jni.so
+  3104800  1981-01-01 01:01   lib/arm64-v8a/libdjisqlcipher.so
+   589200  1981-01-01 01:01   lib/arm64-v8a/libdjivideo.so
+   272312  1981-01-01 01:01   lib/arm64-v8a/libdjiwpv2.so
+  6971632  1981-01-01 01:01   lib/arm64-v8a/libffmpeg.so
+   251856  1981-01-01 01:01   lib/arm64-v8a/libnative-buffer.so
+   212568  1981-01-01 01:01   lib/arm64-v8a/librtcm.so
+    34648  1981-01-01 01:01   lib/arm64-v8a/librtk-lib.so
+   191856  1981-01-01 01:01   lib/arm64-v8a/libsfjni.so
+  1017888  1981-01-01 01:01   lib/arm64-v8a/libudt.so
+   140896  1981-01-01 01:01   lib/arm64-v8a/libudtjni.so
+  2521736  1981-01-01 01:01   lib/arm64-v8a/libutmiss_jni.so
+    54912  1981-01-01 01:01   lib/arm64-v8a/libwaes.so
+   539952  1981-01-01 01:01   lib/arm64-v8a/libyuv2.so
+      632  1981-01-01 01:01   res/raw/dji1080gdriframe.h264
+      516  1981-01-01 01:01   res/raw/iframe_1024x768_wm100.h264
+      483  1981-01-01 01:01   res/raw/iframe_1080x720_gd600.h264
+      424  1981-01-01 01:01   res/raw/iframe_1080x720_wm620.h264
+      423  1981-01-01 01:01   res/raw/iframe_1088x720_wm620.h264
+      781  1981-01-01 01:01   res/raw/iframe_1280x720_3s.h264
+      607  1981-01-01 01:01   res/raw/iframe_1280x720_ins.h264
+      429  1981-01-01 01:01   res/raw/iframe_1280x720_m600.h264
+      311  1981-01-01 01:01   res/raw/iframe_1280x720_osmo_gop.h264
+      478  1981-01-01 01:01   res/raw/iframe_1280x720_p4.h264
+      371  1981-01-01 01:01   res/raw/iframe_1280x720_wm160.h264
+      347  1981-01-01 01:01   res/raw/iframe_1280x720_wm220.h264
+      282  1981-01-01 01:01   res/raw/iframe_1280x720_wm230.h264
+      424  1981-01-01 01:01   res/raw/iframe_1280x720_wm620.h264
+     8755  1981-01-01 01:01   res/raw/iframe_1280x960_pm430.h264
+      339  1981-01-01 01:01   res/raw/iframe_1280x960_wm230.h264
+      453  1981-01-01 01:01   res/raw/iframe_1344x720_wm620.h264
+      449  1981-01-01 01:01   res/raw/iframe_1360x720_wm620.h264
+      807  1981-01-01 01:01   res/raw/iframe_1440x1088_wm620.h264
+     1050  1981-01-01 01:01   res/raw/iframe_1632x1080_wm620.h264
+      489  1981-01-01 01:01   res/raw/iframe_1760x720_wm620.h264
+      566  1981-01-01 01:01   res/raw/iframe_1920x1024_wm620.h264
+      621  1981-01-01 01:01   res/raw/iframe_1920x1080_m600.h264
+      697  1981-01-01 01:01   res/raw/iframe_1920x1088_wm620.h264
+      807  1981-01-01 01:01   res/raw/iframe_1920x1440_wm620.h264
+      514  1981-01-01 01:01   res/raw/iframe_1920x800_wm620.h264
+      488  1981-01-01 01:01   res/raw/iframe_608x448_wm620.h264
+      197  1981-01-01 01:01   res/raw/iframe_640x368_osmo_gop.h264
+    53282  1981-01-01 01:01   res/raw/iframe_640x368_wm620.h264
+      381  1981-01-01 01:01   res/raw/iframe_640x480.h264
+     5985  1981-01-01 01:01   res/raw/iframe_720x480_m600.h264
+      386  1981-01-01 01:01   res/raw/iframe_720x480_wm620.h264
+     3102  1981-01-01 01:01   res/raw/iframe_720x576_m600.h264
+      433  1981-01-01 01:01   res/raw/iframe_848x480.h264
+      393  1981-01-01 01:01   res/raw/iframe_896x480.h264
+      676  1981-01-01 01:01   res/raw/iframe_960x720_3s.h264
+      273  1981-01-01 01:01   res/raw/iframe_960x720_osmo_gop.h264
+      361  1981-01-01 01:01   res/raw/iframe_960x720_wm160.h264
+      260  1981-01-01 01:01   res/raw/iframe_960x720_wm230.h264
+      408  1981-01-01 01:01   res/raw/iframe_960x720_wm620.h264
+      427  1981-01-01 01:01   res/raw/iframe_cam_cap_4p.h264
+      483  1981-01-01 01:01   res/raw/iframe_gd600_1280x720.h264
+      449  1981-01-01 01:01   res/raw/iframe_p4p_1344x720.h264
+      424  1981-01-01 01:01   res/raw/iframe_p4p_720_16x9.h264
+      424  1981-01-01 01:01   res/raw/iframe_p4p_720_3x2.h264
+      408  1981-01-01 01:01   res/raw/iframe_p4p_720_4x3.h264
+      347  1981-01-01 01:01   res/raw/iframe_wm220_1280x720.h264
+package: name='com.kenzobengy.peppefly' versionCode='1' versionName='V01' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+minSdkVersion:'29'
+targetSdkVersion:'33'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+uses-permission: name='android.permission.ACCESS_WIFI_STATE'
+uses-permission: name='android.permission.CHANGE_WIFI_STATE'
+uses-permission: name='android.permission.ACCESS_COARSE_LOCATION'
+uses-permission: name='android.permission.ACCESS_FINE_LOCATION'
+uses-permission: name='android.permission.READ_PHONE_STATE'
+uses-permission: name='android.permission.VIBRATE'
+uses-permission: name='android.permission.WRITE_EXTERNAL_STORAGE' maxSdkVersion='29'
+uses-permission: name='android.permission.READ_EXTERNAL_STORAGE' maxSdkVersion='32'
+uses-permission: name='android.permission.WAKE_LOCK'
+uses-permission: name='android.permission.CHANGE_NETWORK_STATE'
+uses-permission: name='android.permission.SYSTEM_ALERT_WINDOW'
+uses-permission: name='android.permission.GET_TASKS'
+uses-permission: name='android.permission.KILL_BACKGROUND_PROCESSES'
+application-label:'PeppeFly'
+application-label-af:'PeppeFly'
+application-label-am:'PeppeFly'
+application-label-ar:'PeppeFly'
+application-label-as:'PeppeFly'
+application-label-az:'PeppeFly'
+application-label-be:'PeppeFly'
+application-label-bg:'PeppeFly'
+application-label-bn:'PeppeFly'
+application-label-bs:'PeppeFly'
+application-label-ca:'PeppeFly'
+application-label-cs:'PeppeFly'
+application-label-da:'PeppeFly'
+application-label-de:'PeppeFly'
+application-label-el:'PeppeFly'
+application-label-en-AU:'PeppeFly'
+application-label-en-CA:'PeppeFly'
+application-label-en-GB:'PeppeFly'
+application-label-en-IN:'PeppeFly'
+application-label-en-XC:'PeppeFly'
+application-label-es:'PeppeFly'
+application-label-es-US:'PeppeFly'
+application-label-et:'PeppeFly'
+application-label-eu:'PeppeFly'
+application-label-fa:'PeppeFly'
+application-label-fi:'PeppeFly'
+application-label-fr:'PeppeFly'
+application-label-fr-CA:'PeppeFly'
+application-label-gl:'PeppeFly'
+application-label-gu:'PeppeFly'
+application-label-hi:'PeppeFly'
+application-label-hr:'PeppeFly'
+application-label-hu:'PeppeFly'
+application-label-hy:'PeppeFly'
+application-label-in:'PeppeFly'
+application-label-is:'PeppeFly'
+application-label-it:'PeppeFly'
+application-label-iw:'PeppeFly'
+application-label-ja:'PeppeFly'
+application-label-ka:'PeppeFly'
+application-label-kk:'PeppeFly'
+application-label-km:'PeppeFly'
+application-label-kn:'PeppeFly'
+application-label-ko:'PeppeFly'
+application-label-ky:'PeppeFly'
+application-label-lo:'PeppeFly'
+application-label-lt:'PeppeFly'
+application-label-lv:'PeppeFly'
+application-label-mk:'PeppeFly'
+application-label-ml:'PeppeFly'
+application-label-mn:'PeppeFly'
+application-label-mr:'PeppeFly'
+application-label-ms:'PeppeFly'
+application-label-my:'PeppeFly'
+application-label-nb:'PeppeFly'
+application-label-ne:'PeppeFly'
+application-label-nl:'PeppeFly'
+application-label-or:'PeppeFly'
+application-label-pa:'PeppeFly'
+application-label-pl:'PeppeFly'
+application-label-pt:'PeppeFly'
+application-label-pt-BR:'PeppeFly'
+application-label-pt-PT:'PeppeFly'
+application-label-ro:'PeppeFly'
+application-label-ru:'PeppeFly'
+application-label-si:'PeppeFly'
+application-label-sk:'PeppeFly'
+application-label-sl:'PeppeFly'
+application-label-sq:'PeppeFly'
+application-label-sr:'PeppeFly'
+application-label-sr-Latn:'PeppeFly'
+application-label-sv:'PeppeFly'
+application-label-sw:'PeppeFly'
+application-label-ta:'PeppeFly'
+application-label-te:'PeppeFly'
+application-label-th:'PeppeFly'
+application-label-tl:'PeppeFly'
+application-label-tr:'PeppeFly'
+application-label-uk:'PeppeFly'
+application-label-ur:'PeppeFly'
+application-label-uz:'PeppeFly'
+application-label-vi:'PeppeFly'
+application-label-zh-CN:'PeppeFly'
+application-label-zh-HK:'PeppeFly'
+application-label-zh-TW:'PeppeFly'
+application-label-zu:'PeppeFly'
+application-icon-120:'res/mipmap-anydpi-v26/ic_launcher.xml'
+application-icon-160:'res/mipmap-anydpi-v26/ic_launcher.xml'
+application-icon-240:'res/mipmap-anydpi-v26/ic_launcher.xml'
+application-icon-320:'res/mipmap-anydpi-v26/ic_launcher.xml'
+application-icon-480:'res/mipmap-anydpi-v26/ic_launcher.xml'
+application-icon-640:'res/mipmap-anydpi-v26/ic_launcher.xml'
+application-icon-65534:'res/mipmap-anydpi-v26/ic_launcher.xml'
+application-icon-65535:'res/mipmap-anydpi-v26/ic_launcher.xml'
+application: label='PeppeFly' icon='res/mipmap-anydpi-v26/ic_launcher.xml'
+application-debuggable
+uses-library-not-required:'org.apache.http.legacy'
+uses-library-not-required:'com.android.future.usb.accessory'
+launchable-activity: name='com.kenzobengy.peppefly.MainActivity'  label='' icon=''
+feature-group: label=''
+  uses-feature: name='android.hardware.usb.accessory'
+  uses-feature-not-required: name='android.hardware.usb.host'
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+  uses-feature: name='android.hardware.location'
+  uses-implied-feature: name='android.hardware.location' reason='requested android.permission.ACCESS_COARSE_LOCATION permission, and requested android.permission.ACCESS_FINE_LOCATION permission'
+  uses-feature: name='android.hardware.screen.landscape'
+  uses-implied-feature: name='android.hardware.screen.landscape' reason='one or more activities have specified a landscape orientation'
+  uses-feature: name='android.hardware.wifi'
+  uses-implied-feature: name='android.hardware.wifi' reason='requested android.permission.ACCESS_WIFI_STATE permission, and requested android.permission.CHANGE_WIFI_STATE permission'
+main
+other-receivers
+other-services
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--' 'af' 'am' 'ar' 'as' 'az' 'be' 'bg' 'bn' 'bs' 'ca' 'cs' 'da' 'de' 'el' 'en-AU' 'en-CA' 'en-GB' 'en-IN' 'en-XC' 'es' 'es-US' 'et' 'eu' 'fa' 'fi' 'fr' 'fr-CA' 'gl' 'gu' 'hi' 'hr' 'hu' 'hy' 'in' 'is' 'it' 'iw' 'ja' 'ka' 'kk' 'km' 'kn' 'ko' 'ky' 'lo' 'lt' 'lv' 'mk' 'ml' 'mn' 'mr' 'ms' 'my' 'nb' 'ne' 'nl' 'or' 'pa' 'pl' 'pt' 'pt-BR' 'pt-PT' 'ro' 'ru' 'si' 'sk' 'sl' 'sq' 'sr' 'sr-Latn' 'sv' 'sw' 'ta' 'te' 'th' 'tl' 'tr' 'uk' 'ur' 'uz' 'vi' 'zh-CN' 'zh-HK' 'zh-TW' 'zu'
+densities: '120' '160' '240' '320' '480' '640' '65534' '65535'
+native-code: 'arm64-v8a'
+    resource 0x7f0e0003 raw/dji1080gdriframe
+      () (file) res/raw/dji1080gdriframe.h264
+    resource 0x7f0e000a raw/iframe_1024x768_wm100
+      () (file) res/raw/iframe_1024x768_wm100.h264
+    resource 0x7f0e000b raw/iframe_1080x720_gd600
+      () (file) res/raw/iframe_1080x720_gd600.h264
+    resource 0x7f0e000c raw/iframe_1080x720_wm620
+      () (file) res/raw/iframe_1080x720_wm620.h264
+    resource 0x7f0e000d raw/iframe_1088x720_wm620
+      () (file) res/raw/iframe_1088x720_wm620.h264
+    resource 0x7f0e000e raw/iframe_1280x720_3s
+      () (file) res/raw/iframe_1280x720_3s.h264
+    resource 0x7f0e000f raw/iframe_1280x720_ins
+      () (file) res/raw/iframe_1280x720_ins.h264
+    resource 0x7f0e0010 raw/iframe_1280x720_m600
+      () (file) res/raw/iframe_1280x720_m600.h264
+    resource 0x7f0e0011 raw/iframe_1280x720_osmo_gop
+      () (file) res/raw/iframe_1280x720_osmo_gop.h264
+    resource 0x7f0e0012 raw/iframe_1280x720_p4
+      () (file) res/raw/iframe_1280x720_p4.h264
+    resource 0x7f0e0013 raw/iframe_1280x720_wm160
+      () (file) res/raw/iframe_1280x720_wm160.h264
+    resource 0x7f0e0014 raw/iframe_1280x720_wm220
+      () (file) res/raw/iframe_1280x720_wm220.h264
+    resource 0x7f0e0015 raw/iframe_1280x720_wm230
+      () (file) res/raw/iframe_1280x720_wm230.h264
+    resource 0x7f0e0016 raw/iframe_1280x720_wm620
+      () (file) res/raw/iframe_1280x720_wm620.h264
+    resource 0x7f0e0017 raw/iframe_1280x960_pm430
+      () (file) res/raw/iframe_1280x960_pm430.h264
+    resource 0x7f0e0018 raw/iframe_1280x960_wm230
+      () (file) res/raw/iframe_1280x960_wm230.h264
+    resource 0x7f0e0019 raw/iframe_1344x720_wm620
+      () (file) res/raw/iframe_1344x720_wm620.h264
+    resource 0x7f0e001a raw/iframe_1360x720_wm620
+      () (file) res/raw/iframe_1360x720_wm620.h264
+    resource 0x7f0e001b raw/iframe_1440x1088_wm620
+      () (file) res/raw/iframe_1440x1088_wm620.h264
+    resource 0x7f0e001c raw/iframe_1632x1080_wm620
+      () (file) res/raw/iframe_1632x1080_wm620.h264
+    resource 0x7f0e001d raw/iframe_1760x720_wm620
+      () (file) res/raw/iframe_1760x720_wm620.h264
+    resource 0x7f0e001e raw/iframe_1920x1024_wm620
+      () (file) res/raw/iframe_1920x1024_wm620.h264
+    resource 0x7f0e001f raw/iframe_1920x1080_m600
+      () (file) res/raw/iframe_1920x1080_m600.h264
+    resource 0x7f0e0020 raw/iframe_1920x1088_wm620
+      () (file) res/raw/iframe_1920x1088_wm620.h264
+    resource 0x7f0e0021 raw/iframe_1920x1440_wm620
+      () (file) res/raw/iframe_1920x1440_wm620.h264
+    resource 0x7f0e0022 raw/iframe_1920x800_wm620
+      () (file) res/raw/iframe_1920x800_wm620.h264
+    resource 0x7f0e0023 raw/iframe_608x448_wm620
+      () (file) res/raw/iframe_608x448_wm620.h264
+    resource 0x7f0e0024 raw/iframe_640x368_osmo_gop
+      () (file) res/raw/iframe_640x368_osmo_gop.h264
+    resource 0x7f0e0025 raw/iframe_640x368_wm620
+      () (file) res/raw/iframe_640x368_wm620.h264
+    resource 0x7f0e0026 raw/iframe_640x480
+      () (file) res/raw/iframe_640x480.h264
+    resource 0x7f0e0027 raw/iframe_720x480_m600
+      () (file) res/raw/iframe_720x480_m600.h264
+    resource 0x7f0e0028 raw/iframe_720x480_wm620
+      () (file) res/raw/iframe_720x480_wm620.h264
+    resource 0x7f0e0029 raw/iframe_720x576_m600
+      () (file) res/raw/iframe_720x576_m600.h264
+    resource 0x7f0e002a raw/iframe_848x480
+      () (file) res/raw/iframe_848x480.h264
+    resource 0x7f0e002b raw/iframe_896x480
+      () (file) res/raw/iframe_896x480.h264
+    resource 0x7f0e002c raw/iframe_960x720_3s
+      () (file) res/raw/iframe_960x720_3s.h264
+    resource 0x7f0e002d raw/iframe_960x720_osmo_gop
+      () (file) res/raw/iframe_960x720_osmo_gop.h264
+    resource 0x7f0e002e raw/iframe_960x720_wm160
+      () (file) res/raw/iframe_960x720_wm160.h264
+    resource 0x7f0e002f raw/iframe_960x720_wm230
+      () (file) res/raw/iframe_960x720_wm230.h264
+    resource 0x7f0e0030 raw/iframe_960x720_wm620
+      () (file) res/raw/iframe_960x720_wm620.h264
+    resource 0x7f0e0031 raw/iframe_cam_cap_4p
+      () (file) res/raw/iframe_cam_cap_4p.h264
+    resource 0x7f0e0032 raw/iframe_gd600_1280x720
+      () (file) res/raw/iframe_gd600_1280x720.h264
+    resource 0x7f0e0033 raw/iframe_p4p_1344x720
+      () (file) res/raw/iframe_p4p_1344x720.h264
+    resource 0x7f0e0034 raw/iframe_p4p_720_16x9
+      () (file) res/raw/iframe_p4p_720_16x9.h264
+    resource 0x7f0e0035 raw/iframe_p4p_720_3x2
+      () (file) res/raw/iframe_p4p_720_3x2.h264
+    resource 0x7f0e0036 raw/iframe_p4p_720_4x3
+      () (file) res/raw/iframe_p4p_720_4x3.h264
+    resource 0x7f0e0037 raw/iframe_wm220_1280x720
+      () (file) res/raw/iframe_wm220_1280x720.h264
