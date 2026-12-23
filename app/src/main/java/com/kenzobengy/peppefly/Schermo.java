@@ -4,12 +4,11 @@ import android.content.*;
 import android.graphics.SurfaceTexture;
 import android.view.*;
 import android.widget.FrameLayout;
-import dji.sdk.codec.DJICodecManager;
 
 /** Riquadro del video dal vivo: sceglie tra decodificatore del chip e decodificatore sicuro. */
 public class Schermo extends FrameLayout implements TextureView.SurfaceTextureListener {
     static final int AUTO = 0, CHIP = 1, SICURA = 2;
-    private final SharedPreferences sp; private TextureView v; private DJICodecManager chip; private DecoderSicuro sicuro;
+    private final SharedPreferences sp; private TextureView v; private Chip chip; private DecoderSicuro sicuro;
     private boolean acceso, usaSicuro; private int vw = 16, vh = 9; private long ultimoQuadro, pacchettiPrima, quadri; private long inizioDati;
     String avviso = "";
     public Schermo(Context c) { super(c); sp = c.getSharedPreferences("video", 0); setBackgroundColor(0xFF000000); }
@@ -22,18 +21,18 @@ public class Schermo extends FrameLayout implements TextureView.SurfaceTextureLi
     private void nuovaVista() { removeAllViews(); v = new TextureView(getContext()); v.setSurfaceTextureListener(this); addView(v, new LayoutParams(-1, -1, Gravity.CENTER)); ultimoQuadro = 0; inizioDati = 0; pacchettiPrima = Drone.I.pacchettiVideo; }
     void spegni() { if (!acceso) return; acceso = false; Drone.I.video = null; ferma(); removeAllViews(); v = null; }
     private void ferma() {
-        Drone.I.video = null; if (chip != null) { try { chip.cleanSurface(); chip.destroyCodec(); } catch (Throwable e) { Diario.scrivi("chiusura chip: " + e); } chip = null; }
+        Drone.I.video = null; if (chip != null) { try { chip.chiudi(); } catch (Throwable e) { Diario.scrivi("chiusura chip: " + e); } chip = null; }
         if (sicuro != null) { sicuro.chiudi(); sicuro = null; }
     }
     @Override public void onSurfaceTextureAvailable(SurfaceTexture t, int w, int h) {
         if (!acceso || v == null || v.getSurfaceTexture() != t) return;
         Diario.scrivi("schermo video pronto, decodifica " + inUso());
         if (usaSicuro) { DecoderSicuro d = sicuro = new DecoderSicuro(new Surface(t), this::iniziale, (a, b) -> post(() -> { vw = a; vh = b; requestLayout(); })); Drone.I.video = d::dati; }
-        else try { DJICodecManager m = chip = new DJICodecManager(getContext().getApplicationContext(), t, w, h); Drone.I.video = m::sendDataToDecoder; } catch (Throwable e) { Diario.scrivi("decodifica chip: " + e); if (modo() == AUTO) post(this::passaASicura); }
+        else try { Chip m = chip = new Chip(getContext().getApplicationContext(), t, w, h); Drone.I.video = m::dati; } catch (Throwable e) { Diario.scrivi("decodifica chip: " + e); if (modo() == AUTO) post(this::passaASicura); }
     }
-    @Override public void onSurfaceTextureSizeChanged(SurfaceTexture t, int w, int h) { if (chip != null) try { chip.onSurfaceSizeChanged(w, h, 0); } catch (Throwable ignored) { } }
+    @Override public void onSurfaceTextureSizeChanged(SurfaceTexture t, int w, int h) { if (chip != null) try { chip.misura(w, h); } catch (Throwable ignored) { } }
     @Override public boolean onSurfaceTextureDestroyed(SurfaceTexture t) { if (v != null && v.getSurfaceTexture() == t) ferma(); return true; }
-    @Override public void onSurfaceTextureUpdated(SurfaceTexture t) { quadri++; ultimoQuadro = System.currentTimeMillis(); if (chip != null) try { int a = chip.getVideoWidth(), b = chip.getVideoHeight(); if (a > 0 && b > 0 && (a != vw || b != vh)) { vw = a; vh = b; Diario.scrivi("video " + a + "×" + b); requestLayout(); } } catch (Throwable ignored) { } }
+    @Override public void onSurfaceTextureUpdated(SurfaceTexture t) { quadri++; ultimoQuadro = System.currentTimeMillis(); if (chip != null) try { int a = chip.larghezza(), b = chip.altezza(); if (a > 0 && b > 0 && (a != vw || b != vh)) { vw = a; vh = b; Diario.scrivi("video " + a + "×" + b); requestLayout(); } } catch (Throwable ignored) { } }
     /** wm160 è la sigla interna DJI del Mavic Mini. */
     private byte[] iniziale(int w, int h) { int r = getResources().getIdentifier("iframe_" + w + "x" + h + "_wm160", "raw", getContext().getPackageName()); if (r == 0) return null; try (java.io.InputStream i = getResources().openRawResource(r)) { return leggi(i); } catch (Exception e) { return null; } }
     private static byte[] leggi(java.io.InputStream i) throws java.io.IOException { java.io.ByteArrayOutputStream o = new java.io.ByteArrayOutputStream(); byte[] b = new byte[8192]; int n; while ((n = i.read(b)) > 0) o.write(b, 0, n); return o.toByteArray(); }

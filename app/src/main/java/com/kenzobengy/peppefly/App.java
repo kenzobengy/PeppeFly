@@ -16,6 +16,7 @@ public class App extends Application {
             try (FileWriter w = new FileWriter(new File(getFilesDir(), "errore.txt"))) { w.write(Diario.testo() + "\nFilo " + t.getName() + "\n" + traccia(e)); } catch (Exception ignored) { }
             if (prima != null) prima.uncaughtException(t, e);
         });
+        if (android.os.Build.SUPPORTED_ABIS[0].startsWith("x86")) { erroreKit = new UnsupportedOperationException("il kit DJI funziona solo su processori ARM"); return; }
         try { com.cySdkyc.clx.Helper.install(this); Diario.scrivi("kit DJI caricato"); }
         catch (Throwable e) { erroreKit = e; Diario.scrivi("kit DJI non caricato: " + e); }
     }
