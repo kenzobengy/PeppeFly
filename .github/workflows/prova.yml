@@ -1,0 +1,29 @@
+name: Prova
+# Compila ogni modifica sul ramo di lavoro, senza pubblicare niente.
+on: { push: { branches: [lavoro] } }
+permissions: { contents: write }
+jobs:
+  compila:
+    runs-on: ubuntu-latest
+    env: { DJI_APP_KEY: "${{ secrets.DJI_APP_KEY }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Chiave DJI
+        run: 'K=$(echo -n "$DJI_APP_KEY" | tr -d "[:space:]"); if [ -z "$K" ]; then echo "::warning::CHIAVE ASSENTE"; elif [[ "$K" =~ ^[0-9a-f]{24}$ ]]; then echo "::notice::CHIAVE OK"; else echo "::warning::CHIAVE CON FORMATO INATTESO, lunghezza ${#K}"; fi'
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: 8.11.1 }
+      - name: Compila
+        run: |
+          set -o pipefail; mkdir -p esiti
+          gradle assembleRelease --console=plain 2>&1 | tee esiti/log.txt | tail -60
+      - name: Esiti
+        if: always()
+        run: |
+          mkdir -p esiti; P=$(find ~/.gradle -name 'dji-sdk-provided-4.18*.jar' | head -1)
+          for c in dji.sdk.codec.DJICodecManager dji.sdk.airlink.AirLink dji.common.flightcontroller.FlightControllerState dji.sdk.camera.VideoFeeder dji.sdk.flightcontroller.FlightController; do javap -cp "$P" "$c" ; done > esiti/api.txt 2>&1
+          A=$(find app/build/outputs -name '*.apk' | head -1); if [ -n "$A" ]; then ls -l "$A"; unzip -l "$A" | grep -E 'iframe|\.so' ; $ANDROID_HOME/build-tools/35.0.0/aapt2 dump badging "$A"; $ANDROID_HOME/build-tools/35.0.0/aapt2 dump resources "$A" | grep -i iframe; fi > esiti/apk.txt 2>&1
+          K=$(echo -n "$DJI_APP_KEY" | tr -d "[:space:]"); [ -n "$K" ] && sed -i "s/$K/NASCOSTA/g" esiti/*.txt
+          cd esiti; git init -q -b prove; git config user.name prove; git config user.email prove@example.com; git add -A; git commit -qm Esiti
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" prove
