@@ -41,7 +41,7 @@ public class DecoderSicuro {
         } catch (Exception e) { throw new RuntimeException(e); }
     }
     private boolean invia(byte[] d, boolean chiave) {
-            int i = -1; for (int k = 0; k < 20 && vivo && i < 0; k++) { i = c.dequeueInputBuffer(10_000); svuota(); }
+            int i = -1; for (int k = 0; k < 100 && vivo && i < 0; k++) { i = c.dequeueInputBuffer(10_000); svuota(); }
             if (i < 0) { Diario.scrivi("decoder sicuro occupato"); return false; }
             ByteBuffer b = c.getInputBuffer(i); b.clear();
             if (d.length > b.capacity()) { c.queueInputBuffer(i, 0, 0, pts, 0); return false; }
