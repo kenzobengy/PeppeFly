@@ -30,6 +30,7 @@ android {
 dependencies {
     implementation('com.dji:dji-sdk:4.18') { exclude module: 'library-anti-distortion' }
     compileOnly 'com.dji:dji-sdk-provided:4.18'
+    androidTestCompileOnly 'com.dji:dji-sdk-provided:4.18'
     implementation 'androidx.multidex:multidex:2.0.1'
     implementation 'androidx.appcompat:appcompat:1.2.0'
     implementation 'androidx.core:core:1.6.0'
